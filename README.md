@@ -20,7 +20,7 @@ You'll find here —
 
 ### Current toolbox
 
-Python · C++ · Google Earth Engine · OpenCV · Git · SQL · Figma
+Java · C · Google Earth Engine · OpenCV · Git · SQL · Figma
 
 Currently learning —
 Machine Learning • Signal Processing • Embedded Systems • Computer Vision
