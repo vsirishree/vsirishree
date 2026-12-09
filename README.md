@@ -6,7 +6,7 @@ I'm an Electronics & Computer Engineering student who loves building technology 
 
 I also spend an unreasonable amount of time sketching animals, reading research papers, and wondering how engineering can help protect nature.
 
-You'll find here —
+You'll find here:
 
 ★ Wildlife & conservation technology projects
 
@@ -27,13 +27,13 @@ Machine Learning • Signal Processing • Embedded Systems • Computer Vision
 
 ## A little more about me
 
-🎨 I run an art account where I draw and paint everything that interests me 
+I run an art account where I draw and paint everything that interests me 
 
-🌱 I'm fascinated by using AI for environmental conservation
+I'm fascinated by using AI for environmental conservation
 
-📖 You'll probably find me switching between research papers and paint smeared books
+You'll probably find me switching between research papers and paint smeared books
 
-🎵 Taylor Swift is almost always playing while I code
+Taylor Swift is almost always playing while I code
 
 ## Let's build something meaningful.
 
